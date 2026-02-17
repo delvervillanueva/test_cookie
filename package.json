@@ -1,0 +1,19 @@
+{
+  "name": "academic-monitoring-cookie-interceptor-demo",
+  "version": "1.0.0",
+  "description": "Demo backend con interceptor para cookies y monitoreo académico/asistencia en tiempo real",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "check": "node --check src/server.js"
+  },
+  "keywords": [
+    "cookie",
+    "interceptor",
+    "attendance",
+    "academic-monitoring"
+  ],
+  "author": "",
+  "license": "MIT"
+}
